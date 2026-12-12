@@ -239,11 +239,27 @@ footer {
         height: 100px;
     }
     /* Делаем кнопки большими и удобными для пальца */
-    .btn, .telegram-link, .spotify-link {
-        display: block; /* Кнопки встанут друг под другом */
-        width: 100%;
-        margin: 10px 0;
-        padding: 15px;
-        font-size: 20px;
-    }
+   .btn, .telegram-link, .spotify-link {
+    display: inline-block;
+    background-color: #222;
+    padding: 20px 40px; /* Вот это делает кнопку большой и толстой (20 сверху/снизу, 40 по бокам) */
+    font-size: 24px; /* Увеличиваем шрифт */
+    text-decoration: none;
+    border: 1px solid #666;
+    font-family: 'VT323', monospace;
+    transition: all 0.3s;
+    margin: 10px; /* Отступы между кнопками */
+    min-width: 250px; /* Минимальная ширина кнопки, чтобы она не была узкой */
+    text-align: center;
+}
+
+/* Цвета для каждой кнопки (оставляем как было) */
+.telegram-link { color: #d13030; border-color: #d13030; }
+.telegram-link:hover { background-color: #d13030; color: #fff; }
+
+.spotify-link { color: #1DB954; border-color: #1DB954; }
+.spotify-link:hover { background-color: #1DB954; color: #fff; }
+
+.btn { color: #fff; border-color: #666; }
+.btn:hover { background-color: #d13030; border-color: #d13030; color: #fff; }
 }
