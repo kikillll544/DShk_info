@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&family=Courier+Prime:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #d1d1d1;
+    font-family: 'Courier Prime', monospace;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+
+
+/* Затемнение, чтобы текст читался */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(10, 10, 10, 0.7);
+}
+
+.hero h1 {
+    position: relative;
+    font-size: 70px;
+    color: #d13030;
+    text-shadow: 2px 2px 0 #000, 0 0 15px rgba(209, 48, 48, 0.8);
+    letter-spacing: 5px;
+    font-family: 'VT323', monospace;
+}
+
+/* --- ОСНОВНОЙ КОНТЕЙНЕР --- */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* --- БЛОК ABOUT ME --- */
+.about-section h2 {
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.intro-text {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+.fandoms-text {
+    font-size: 18px;
+    color: #b0b0b0; /* Чуть более светлый серый */
+    margin-bottom: 25px;
+    padding: 10px;
+    border-left: 3px solid #d13030; /* Красная полоска слева для красоты */
+    background-color: #111;
+}
+.small-note {
+    font-size: 14px;
+    color: #666;
+}
+
+.info-list {
+    list-style-type: none;
+    margin: 20px 0;
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-left: 3px solid #d13030;
+}
+
+.info-list li { 
+    margin-bottom: 8px; 
+}
+
+/* --- БЛОКИ DNI И W2I --- */
+.lists-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.list-box {
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 15px;
+}
+
+.list-box h3 {
+    color: #d13030;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-family: 'VT323', monospace;
+}
+
+.list-box ul {
+    list-style-type: none;
+    color: #999;
+}
+
+.list-box ul li {
+    margin-bottom: 5px;
+}
+
+.list-box ul li::before {
+    content: "> ";
+    color: #d13030;
+}
+
+/* --- БЛОК BYI --- */
+.byi-box {
+    margin-top: 20px;
+    background-color: #1a1515;
+    border: 1px solid #4a1a1a;
+    padding: 15px;
+    font-style: italic;
+}
+
+.byi-box h3 { 
+    color: #d13030; 
+    margin-bottom: 10px; 
+    font-family: 'VT323', monospace;
+}
+
+/* --- ГАЛЕРЕЯ ВНИЗУ --- */
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 40px;
+    padding-bottom: 40px;
+}
+
+.gallery img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid #333;
+    transition: transform 0.3s, border-color 0.3s, filter 0.3s;
+    filter: grayscale(40%);
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    border-color: #d13030;
+    filter: grayscale(0%);
+}
+
+/* --- ФУТЕР (Ссылка на ТГ) --- */
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #222;
+    background-color: #050505;
+}
+
+.telegram-link {
+    display: inline-block;
+    background-color: #222;
+    color: #d13030;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: 1px solid #d13030;
+    font-family: 'VT323', monospace;
+    font-size: 24px;
+    transition: all 0.3s;
+}
+
+.telegram-link:hover {
+    background-color: #d13030;
+    color: #fff;
+}
+.spotify-link {
+    display: inline-block;
+    background-color: #222;
+    color: #1DB954; /* Зеленый цвет Spotify */
+    padding: 10px 20px;
+    text-decoration: none;
+    border: 1px solid #1DB954;
+    font-family: 'VT323', monospace;
+    font-size: 24px;
+    transition: all 0.3s;
+    margin-left: 15px; /* Отступ от кнопки телеграма */
+}
+
+.spotify-link:hover {
+    background-color: #1DB954;
+    color: #fff;
+}
+/* --- СЕТКА ДРУЗЕЙ --- */
+.friends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.friend-card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-family: 'VT323', monospace;
+    color: #d1d1d1;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    cursor: default;
+}
+
+/* Эффект при наведении мыши */
+.friend-card:hover {
+    border-color: #d13030;
+    color: #d13030;
+    background-color: #1a1515;
+    box-shadow: 0 0 10px rgba(209, 48, 48, 0.2); /* Легкое красное свечение */
+}
+/* Настройки для телефонов */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 40px; /* Уменьшаем заголовок, чтобы влезал */
+    }
+    .container {
+        padding: 20px 10px; /* Уменьшаем отступы по бокам */
+    }
+    .gallery {
+        justify-content: center; /* Картинки по центру */
+    }
+    .gallery img {
+        width: 140px; /* Картинки поменьше */
+        height: 100px;
+    }
+    /* Делаем кнопки большими и удобными для пальца */
+    .btn, .telegram-link, .spotify-link {
+        display: block; /* Кнопки встанут друг под другом */
+        width: 100%;
+        margin: 10px 0;
+        padding: 15px;
+        font-size: 20px;
+    }
+}
